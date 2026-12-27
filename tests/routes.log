@@ -1,0 +1,30 @@
+python tests/routes.py (predicate dry run only)
+observer.cpp
+win ok 0 01_title
+win ok 21 02_select
+win ok 54 03_approach
+win ok 88 05_chain
+win ok 151 04_deflect
+win ok 169 06_nova
+win ok 418 07_forge
+win ok 463 08_round2
+win ok 649 09_overdrive
+win ok 796 10_victory
+win ok 796 input and contact
+win ok 796 cpu stalk defend-or-punish strike
+win ok 796 advanced mechanics
+win ok 797 rematch
+route=win events=10 failures=0 stopped=1
+lose ok 0 01_title
+lose ok 21 02_select
+lose ok 54 03_approach
+lose ok 116 05_retaliate
+lose ok 158 04_punished
+lose ok 232 06_enemy_nova
+lose ok 512 07_forge
+lose ok 557 08_round2
+lose ok 957 10_defeat
+lose ok 957 input and contact
+lose ok 957 cpu stalk defend-or-punish strike
+lose ok 958 rematch
+route=lose events=9 failures=0 stopped=1

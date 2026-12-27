@@ -1,0 +1,66 @@
+python tests/logic.py
+cl.exe /nologo /std:c++20 /EHsc /permissive- /utf-8 /W4 /WX /O2 /I".\reference\Source\Starforge" ".\tests\check.cpp" /Fe:duel.exe
+check.cpp
+build_exit=0
+duel.exe
+PASS 01 boot title
+PASS 02 select and switch difficulty
+PASS 03 style stats
+PASS 04 standard interval
+PASS 05 inferno interval
+PASS 06 final rage interval
+PASS 07 pause protects timer and attacks
+PASS 08 training dummy toggle
+PASS 09 practice KO resets
+PASS 10 jab cannot hit at age six
+PASS 11 age seven deals 67 and 18 stun
+PASS 12 invulnerability and recoil
+PASS 13 jab freeze and flux
+PASS 14 queue survives hit stop
+PASS 15 push and no repeat, cancel not open
+PASS 16 cancel opens at startup plus two
+PASS 17 second hit floor(102 * 87 / 100)
+PASS 18 one beyond reach
+PASS 19 inclusive reach
+PASS 20 lance jab
+PASS 21 lance drive
+PASS 22 lance crush
+PASS 23 maul crush
+PASS 24 late guard chips four
+PASS 25 splinter bonus 57 + 12
+PASS 26 free regen before guard at tick 3600
+PASS 27 posture equality shatters
+PASS 28 post break armor recovery
+PASS 29 last parry age four
+PASS 30 age five is ordinary block
+PASS 31 interrupt floor(67 * 125 / 100)
+PASS 32 step through attack
+PASS 33 no second step during cooldown
+PASS 34 step reopens on tick 48
+PASS 35 nova denied one short
+PASS 36 nova priority and exact cost
+PASS 37 maul nova
+PASS 38 capacitor lance nova
+PASS 39 buffer expires before eighth sample
+PASS 40 buffer valid seventh sample
+PASS 41 corner pushbox clamp
+PASS 42 rage below 38 percent
+PASS 43 rage above threshold
+PASS 44 guard cannot chip KO
+PASS 45 exact lethal round one
+PASS 46 forge carries score resets HP
+PASS 47 timeout compares fractions not raw hp
+PASS 48 third-round armor tiebreak
+PASS 49 perfect tie belongs to defender CPU
+PASS 50 AI punishes recovery
+auto=lose ticks=957 score=0:2 hp=0:764 hits=2 guards=0 parries=0 supers=0 best=1 history=31
+PASS 51 reckless policy loses by KO
+PASS 52 multiple AI decisions
+PASS 53 fresh rematch
+auto=win ticks=796 score=2:0 hp=940:0 hits=22 guards=5 parries=5 supers=7 best=3 history=57
+PASS 54 pilot wins by KO
+PASS 55 multiple AI decisions
+PASS 56 parry cancel special in real match
+PASS 57 fresh rematch
+{"passed":57,"total":57}
+run_exit=0

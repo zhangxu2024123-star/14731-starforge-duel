@@ -1,0 +1,167 @@
+{
+  "automated": true,
+  "checks": {
+    "win": [
+      "PROOF PASS win load four atlases tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0",
+      "PROOF PASS win 01_title tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0",
+      "PROOF PASS win 02_select tick=21 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0",
+      "PROOF PASS win 03_approach tick=54 round=1 hp=940/1160 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=1",
+      "PROOF PASS win 05_chain tick=88 round=1 hp=940/1030 score=0:0 flux=52 hits=2 guards=0 parries=0 best=2 casts=0 aiMask=9",
+      "PROOF PASS win 04_deflect tick=151 round=1 hp=940/938 score=0:0 flux=96 hits=3 guards=1 parries=1 best=3 casts=0 aiMask=25",
+      "PROOF PASS win 06_nova tick=169 round=1 hp=940/651 score=0:0 flux=31 hits=4 guards=1 parries=1 best=3 casts=1 aiMask=25",
+      "PROOF PASS win 07_forge tick=418 round=1 hp=940/0 score=1:0 flux=31 hits=11 guards=3 parries=3 best=3 casts=3 aiMask=25",
+      "PROOF PASS win 08_round2 tick=463 round=2 hp=940/1160 score=1:0 flux=40 hits=11 guards=3 parries=3 best=3 casts=3 aiMask=57",
+      "PROOF PASS win 09_overdrive tick=649 round=2 hp=940/440 score=1:0 flux=36 hits=19 guards=3 parries=3 best=3 casts=5 aiMask=57",
+      "PROOF PASS win 10_victory tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57",
+      "PROOF PASS win input and contact tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57",
+      "PROOF PASS win cpu stalk defend-or-punish strike tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57",
+      "PROOF PASS win advanced mechanics tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57",
+      "PROOF PASS win rematch tick=797 round=1 hp=940/1160 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0"
+    ],
+    "lose": [
+      "PROOF PASS lose load four atlases tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0",
+      "PROOF PASS lose 01_title tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0",
+      "PROOF PASS lose 02_select tick=21 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0",
+      "PROOF PASS lose 03_approach tick=54 round=1 hp=1160/940 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=1",
+      "PROOF PASS lose 05_retaliate tick=116 round=1 hp=1160/720 score=0:0 flux=42 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=11",
+      "PROOF PASS lose 04_punished tick=158 round=1 hp=1110/720 score=0:0 flux=52 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=27",
+      "PROOF PASS lose 06_enemy_nova tick=232 round=1 hp=723/720 score=0:0 flux=82 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=27",
+      "PROOF PASS lose 07_forge tick=512 round=1 hp=0/720 score=0:1 flux=100 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=27",
+      "PROOF PASS lose 08_round2 tick=557 round=2 hp=1160/940 score=0:1 flux=40 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=27",
+      "PROOF PASS lose 10_defeat tick=957 round=2 hp=0/764 score=0:2 flux=100 hits=2 guards=0 parries=0 best=1 casts=0 aiMask=31",
+      "PROOF PASS lose input and contact tick=957 round=2 hp=0/764 score=0:2 flux=100 hits=2 guards=0 parries=0 best=1 casts=0 aiMask=31",
+      "PROOF PASS lose cpu stalk defend-or-punish strike tick=957 round=2 hp=0/764 score=0:2 flux=100 hits=2 guards=0 parries=0 best=1 casts=0 aiMask=31",
+      "PROOF PASS lose rematch tick=958 round=1 hp=1160/940 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0"
+    ]
+  },
+  "frames": {
+    "win_01_title.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 776255,
+      "sha256": "3436df4ab762506446bc3115e95da814ddc42f44579cb4bcaec3218c0e8c1cdb",
+      "route": "win"
+    },
+    "win_02_select.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 763522,
+      "sha256": "a6b104e2dfa31c1fbf4f81004e61089fea99a226c676c8022e3badbaf6e62ad5",
+      "route": "win"
+    },
+    "win_03_approach.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 766371,
+      "sha256": "c3d8d8f70b32b51ec56da42070fa90326646b49116bdc73e365a45d6859f910a",
+      "route": "win"
+    },
+    "win_04_deflect.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 753115,
+      "sha256": "f647ed0ec5ea48bacfc5c7f489b494e612d027b0d3225600b49246bea201e291",
+      "route": "win"
+    },
+    "win_05_chain.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 768504,
+      "sha256": "d2f31b6d5eb9cfde74c1fab4c228fd36dcc538702aeef2589c8d186eac39f0c7",
+      "route": "win"
+    },
+    "win_06_nova.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 639551,
+      "sha256": "1a14b7dc4f9fe69316583ad1d55f2ca1b4d259b1a868e31e65de33e845ebd842",
+      "route": "win"
+    },
+    "win_07_forge.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 518716,
+      "sha256": "ae3c205d6bb4c4442500d4fa44190b5d464da70c0e8cea63e23d3f6fabe5f581",
+      "route": "win"
+    },
+    "win_08_round2.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 767826,
+      "sha256": "ec578691397dd50a305bb1fb189e9283714f2e1637211f3cff0c6daf02d11e03",
+      "route": "win"
+    },
+    "win_09_overdrive.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 759242,
+      "sha256": "36d70ba13e5ea7bec7d77d5cbe0cb7af41d9f39ed95e17e02fcbe4ce713f2a76",
+      "route": "win"
+    },
+    "win_10_victory.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 541975,
+      "sha256": "f71d7ea6f3166e44916848eb2d4828f3cf5e2b6469a3a222b6ed6ec5126a8da4",
+      "route": "win"
+    },
+    "lose_02_select.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 761868,
+      "sha256": "ca5afa2c7f9fba14ab7be4ace15b744808ad4312e3a0a16a32ff50f99e5931d5",
+      "route": "lose"
+    },
+    "lose_03_approach.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 772178,
+      "sha256": "20886666b3cd150f411ce36a87c9340137299369552f277b3937c61c519c419c",
+      "route": "lose"
+    },
+    "lose_04_punished.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 759190,
+      "sha256": "a5dac4bde11ebb51fd7db3714fd234d9fc06901caf1c9965f4ef75e18d13a996",
+      "route": "lose"
+    },
+    "lose_05_retaliate.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 761669,
+      "sha256": "5dc5d47eed95f90e77e46b83071c03b375192211cf663b34f3d62e25f0563430",
+      "route": "lose"
+    },
+    "lose_06_enemy_nova.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 648852,
+      "sha256": "f3f937f50642a9fe0ef90207c9c88ec53c11ab9370310e81a1a9cdbe6a40a508",
+      "route": "lose"
+    },
+    "lose_07_forge.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 518702,
+      "sha256": "f2589570b47be412d9e57d91b9555dc8ca09c3f78b03d4e0c5ff997135ef7707",
+      "route": "lose"
+    },
+    "lose_08_round2.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 775013,
+      "sha256": "0e1c964bfc9035024e11a50d3007c25794448b670fabd68adb4a2c81398d617d",
+      "route": "lose"
+    },
+    "lose_10_defeat.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 538568,
+      "sha256": "8b70fe0203336262a4f04f5bf21066b98a209e2d27ec8543e4e22856a6bf0bfc",
+      "route": "lose"
+    }
+  },
+  "passed": 28,
+  "total": 28
+}

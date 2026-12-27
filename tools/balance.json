@@ -1,0 +1,114 @@
+[
+  {
+    "level": 0,
+    "style": 0,
+    "policy": 0,
+    "wins": 16,
+    "trials": 16
+  },
+  {
+    "level": 0,
+    "style": 0,
+    "policy": 1,
+    "wins": 0,
+    "trials": 16
+  },
+  {
+    "level": 0,
+    "style": 0,
+    "policy": 2,
+    "wins": 5,
+    "trials": 16
+  },
+  {
+    "level": 0,
+    "style": 0,
+    "policy": 3,
+    "wins": 0,
+    "trials": 16
+  },
+  {
+    "level": 0,
+    "style": 1,
+    "policy": 0,
+    "wins": 16,
+    "trials": 16
+  },
+  {
+    "level": 0,
+    "style": 1,
+    "policy": 1,
+    "wins": 0,
+    "trials": 16
+  },
+  {
+    "level": 0,
+    "style": 1,
+    "policy": 2,
+    "wins": 1,
+    "trials": 16
+  },
+  {
+    "level": 0,
+    "style": 1,
+    "policy": 3,
+    "wins": 0,
+    "trials": 16
+  },
+  {
+    "level": 1,
+    "style": 0,
+    "policy": 0,
+    "wins": 16,
+    "trials": 16
+  },
+  {
+    "level": 1,
+    "style": 0,
+    "policy": 1,
+    "wins": 0,
+    "trials": 16
+  },
+  {
+    "level": 1,
+    "style": 0,
+    "policy": 2,
+    "wins": 5,
+    "trials": 16
+  },
+  {
+    "level": 1,
+    "style": 0,
+    "policy": 3,
+    "wins": 0,
+    "trials": 16
+  },
+  {
+    "level": 1,
+    "style": 1,
+    "policy": 0,
+    "wins": 16,
+    "trials": 16
+  },
+  {
+    "level": 1,
+    "style": 1,
+    "policy": 1,
+    "wins": 0,
+    "trials": 16
+  },
+  {
+    "level": 1,
+    "style": 1,
+    "policy": 2,
+    "wins": 0,
+    "trials": 16
+  },
+  {
+    "level": 1,
+    "style": 1,
+    "policy": 3,
+    "wins": 0,
+    "trials": 16
+  }
+]

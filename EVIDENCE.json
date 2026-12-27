@@ -1,0 +1,377 @@
+{
+  "problem_id": 14731,
+  "title": "锻星决",
+  "engine": "Unreal Engine",
+  "version": "5.9.0-61469031+++UE5+Release-5.9",
+  "builds": {
+    "starter": {
+      "file": "starter/Binaries/Win64/UnrealEditor-ForgeLab.dll",
+      "sha256": "91fcf61329d6df058a1cc025a421ee9b8ca05332fef3dfc8d362b9da33b2c116",
+      "command": "\"G:\\Epic Games\\UE_5.9\\Engine\\Build\\BatchFiles\\Build.bat\" ForgeLabEditor Win64 Development -Project=.\\starter\\ForgeLab.uproject -WaitMutex -NoHotReloadFromIDE -NoUBTMakefiles",
+      "exit_code": 0
+    },
+    "reference": {
+      "file": "reference/Binaries/Win64/UnrealEditor-Starforge.dll",
+      "sha256": "ea1420a6b4e4f5ca2658b0777a5292e2b2b451213a90151894d7c85b1f65e1c5",
+      "command": "\"G:\\Epic Games\\UE_5.9\\Engine\\Build\\BatchFiles\\Build.bat\" StarforgeEditor Win64 Development -Project=.\\reference\\Starforge.uproject -WaitMutex -NoHotReloadFromIDE -NoUBTMakefiles",
+      "exit_code": 0
+    }
+  },
+  "build_sha256": "ea1420a6b4e4f5ca2658b0777a5292e2b2b451213a90151894d7c85b1f65e1c5",
+  "automated": true,
+  "human_playtest": false,
+  "logic": {
+    "passed": 57,
+    "total": 57
+  },
+  "smoke": {
+    "passed": 28,
+    "total": 28,
+    "routes": {
+      "win": 15,
+      "lose": 13
+    }
+  },
+  "tests": {
+    "passed": 85,
+    "total": 85,
+    "logic": {
+      "passed": 57,
+      "total": 57
+    },
+    "engine": {
+      "passed": 28,
+      "total": 28,
+      "routes": {
+        "win": 15,
+        "lose": 13
+      }
+    }
+  },
+  "renders": {
+    "win_01_title.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 776255,
+      "sha256": "3436df4ab762506446bc3115e95da814ddc42f44579cb4bcaec3218c0e8c1cdb",
+      "route": "win"
+    },
+    "win_02_select.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 763522,
+      "sha256": "a6b104e2dfa31c1fbf4f81004e61089fea99a226c676c8022e3badbaf6e62ad5",
+      "route": "win"
+    },
+    "win_03_approach.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 766371,
+      "sha256": "c3d8d8f70b32b51ec56da42070fa90326646b49116bdc73e365a45d6859f910a",
+      "route": "win"
+    },
+    "win_04_deflect.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 753115,
+      "sha256": "f647ed0ec5ea48bacfc5c7f489b494e612d027b0d3225600b49246bea201e291",
+      "route": "win"
+    },
+    "win_05_chain.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 768504,
+      "sha256": "d2f31b6d5eb9cfde74c1fab4c228fd36dcc538702aeef2589c8d186eac39f0c7",
+      "route": "win"
+    },
+    "win_06_nova.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 639551,
+      "sha256": "1a14b7dc4f9fe69316583ad1d55f2ca1b4d259b1a868e31e65de33e845ebd842",
+      "route": "win"
+    },
+    "win_07_forge.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 518716,
+      "sha256": "ae3c205d6bb4c4442500d4fa44190b5d464da70c0e8cea63e23d3f6fabe5f581",
+      "route": "win"
+    },
+    "win_08_round2.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 767826,
+      "sha256": "ec578691397dd50a305bb1fb189e9283714f2e1637211f3cff0c6daf02d11e03",
+      "route": "win"
+    },
+    "win_09_overdrive.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 759242,
+      "sha256": "36d70ba13e5ea7bec7d77d5cbe0cb7af41d9f39ed95e17e02fcbe4ce713f2a76",
+      "route": "win"
+    },
+    "win_10_victory.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 541975,
+      "sha256": "f71d7ea6f3166e44916848eb2d4828f3cf5e2b6469a3a222b6ed6ec5126a8da4",
+      "route": "win"
+    },
+    "lose_02_select.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 761868,
+      "sha256": "ca5afa2c7f9fba14ab7be4ace15b744808ad4312e3a0a16a32ff50f99e5931d5",
+      "route": "lose"
+    },
+    "lose_03_approach.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 772178,
+      "sha256": "20886666b3cd150f411ce36a87c9340137299369552f277b3937c61c519c419c",
+      "route": "lose"
+    },
+    "lose_04_punished.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 759190,
+      "sha256": "a5dac4bde11ebb51fd7db3714fd234d9fc06901caf1c9965f4ef75e18d13a996",
+      "route": "lose"
+    },
+    "lose_05_retaliate.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 761669,
+      "sha256": "5dc5d47eed95f90e77e46b83071c03b375192211cf663b34f3d62e25f0563430",
+      "route": "lose"
+    },
+    "lose_06_enemy_nova.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 648852,
+      "sha256": "f3f937f50642a9fe0ef90207c9c88ec53c11ab9370310e81a1a9cdbe6a40a508",
+      "route": "lose"
+    },
+    "lose_07_forge.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 518702,
+      "sha256": "f2589570b47be412d9e57d91b9555dc8ca09c3f78b03d4e0c5ff997135ef7707",
+      "route": "lose"
+    },
+    "lose_08_round2.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 775013,
+      "sha256": "0e1c964bfc9035024e11a50d3007c25794448b670fabd68adb4a2c81398d617d",
+      "route": "lose"
+    },
+    "lose_10_defeat.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 538568,
+      "sha256": "8b70fe0203336262a4f04f5bf21066b98a209e2d27ec8543e4e22856a6bf0bfc",
+      "route": "lose"
+    }
+  },
+  "screenshot_count": 18,
+  "screenshot_bytes": 12591117,
+  "keyboard_sha256": {
+    "starter-initial.png": "bb3efa8f5314c59ece108aebeb9d7d6c8148c1c14e7e3655cea92f1efe41b104",
+    "starter-input.png": "cb8da1c5b52642895f09394e8cf2597b6238db37b3dc8481315b2bd202369383",
+    "reference-initial.png": "c6f4453990184cc823248c0896ea06e9e2b323109f625a7ac01a5f077b5de1ba",
+    "reference-input.png": "5ce1f116ee8e29fac9fe06da3927b69113867ed64ecea7d18361a87ebe7300d7"
+  },
+  "launch": "python tests/ueverify.py play",
+  "launch_command": "\"G:\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor.exe\" .\\reference\\Starforge.uproject -game -windowed -ResX=1280 -ResY=720 -ForceRes -NoSplash -NoLiveCoding -NoSound -NoSteam -dx11 -ModelContextProtocolPort=14731",
+  "commands": [
+    "python tests/logic.py",
+    "exit_code=0",
+    "python tests/routes.py",
+    "exit_code=0",
+    "python tests/logic.py --balance",
+    "exit_code=0",
+    "python tools/tune.py",
+    "python tools/tune.py",
+    "exit_code=0",
+    "python tests/ueverify.py reference",
+    "RUN \"G:\\Epic Games\\UE_5.9\\Engine\\Build\\BatchFiles\\Build.bat\" StarforgeEditor Win64 Development -Project=.\\reference\\Starforge.uproject -WaitMutex -NoHotReloadFromIDE -NoUBTMakefiles",
+    "exit_code=0",
+    "python tests/ueverify.py starter",
+    "RUN \"G:\\Epic Games\\UE_5.9\\Engine\\Build\\BatchFiles\\Build.bat\" ForgeLabEditor Win64 Development -Project=.\\starter\\ForgeLab.uproject -WaitMutex -NoHotReloadFromIDE -NoUBTMakefiles",
+    "exit_code=0",
+    "python tests/ueverify.py smoke",
+    "RUN \"G:\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor.exe\" .\\reference\\Starforge.uproject -game -windowed -ResX=1280 -ResY=720 -ForceRes -NoSplash -NoLiveCoding -NoSound -NoSteam -dx11 -ModelContextProtocolPort=14731 -AutoRoute=win -unattended -NoPause -noscreenmessages -stdout -FullStdOutLogOutput -NoCrashDialog",
+    "RUN \"G:\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor.exe\" .\\reference\\Starforge.uproject -game -windowed -ResX=1280 -ResY=720 -ForceRes -NoSplash -NoLiveCoding -NoSound -NoSteam -dx11 -ModelContextProtocolPort=14731 -AutoRoute=lose -unattended -NoPause -noscreenmessages -stdout -FullStdOutLogOutput -NoCrashDialog",
+    "exit_code=0"
+  ],
+  "limitations": "横向判定配合分层透视，静音，英文 HUD，桌面键盘。提供 UE 编辑器游戏模式源码工程，未制作独立安装程序。实测均为自动输入，未进行真人评分。固定种子便于复验，精确读帧策略表现不能推算真人胜率。",
+  "pid": 14731,
+  "order": "14731",
+  "engine_version": "5.9.0",
+  "os": "Windows 11 Pro 10.0.26300.10251",
+  "driver": "621.40",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "build_path": "reference/Binaries/Win64/UnrealEditor-Starforge.dll",
+  "build_command": "python tests/ueverify.py reference",
+  "test_commands": [
+    "python tests/logic.py",
+    "python tests/routes.py",
+    "python tests/logic.py --balance",
+    "python tools/tune.py",
+    "python tools/tune.py",
+    "python tests/ueverify.py reference",
+    "python tests/ueverify.py starter",
+    "python tests/ueverify.py smoke"
+  ],
+  "screenshots": [
+    {
+      "file": "win_01_title.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 776255,
+      "sha256": "3436df4ab762506446bc3115e95da814ddc42f44579cb4bcaec3218c0e8c1cdb",
+      "route": "win"
+    },
+    {
+      "file": "win_02_select.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 763522,
+      "sha256": "a6b104e2dfa31c1fbf4f81004e61089fea99a226c676c8022e3badbaf6e62ad5",
+      "route": "win"
+    },
+    {
+      "file": "win_03_approach.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 766371,
+      "sha256": "c3d8d8f70b32b51ec56da42070fa90326646b49116bdc73e365a45d6859f910a",
+      "route": "win"
+    },
+    {
+      "file": "win_04_deflect.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 753115,
+      "sha256": "f647ed0ec5ea48bacfc5c7f489b494e612d027b0d3225600b49246bea201e291",
+      "route": "win"
+    },
+    {
+      "file": "win_05_chain.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 768504,
+      "sha256": "d2f31b6d5eb9cfde74c1fab4c228fd36dcc538702aeef2589c8d186eac39f0c7",
+      "route": "win"
+    },
+    {
+      "file": "win_06_nova.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 639551,
+      "sha256": "1a14b7dc4f9fe69316583ad1d55f2ca1b4d259b1a868e31e65de33e845ebd842",
+      "route": "win"
+    },
+    {
+      "file": "win_07_forge.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 518716,
+      "sha256": "ae3c205d6bb4c4442500d4fa44190b5d464da70c0e8cea63e23d3f6fabe5f581",
+      "route": "win"
+    },
+    {
+      "file": "win_08_round2.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 767826,
+      "sha256": "ec578691397dd50a305bb1fb189e9283714f2e1637211f3cff0c6daf02d11e03",
+      "route": "win"
+    },
+    {
+      "file": "win_09_overdrive.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 759242,
+      "sha256": "36d70ba13e5ea7bec7d77d5cbe0cb7af41d9f39ed95e17e02fcbe4ce713f2a76",
+      "route": "win"
+    },
+    {
+      "file": "win_10_victory.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 541975,
+      "sha256": "f71d7ea6f3166e44916848eb2d4828f3cf5e2b6469a3a222b6ed6ec5126a8da4",
+      "route": "win"
+    },
+    {
+      "file": "lose_02_select.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 761868,
+      "sha256": "ca5afa2c7f9fba14ab7be4ace15b744808ad4312e3a0a16a32ff50f99e5931d5",
+      "route": "lose"
+    },
+    {
+      "file": "lose_03_approach.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 772178,
+      "sha256": "20886666b3cd150f411ce36a87c9340137299369552f277b3937c61c519c419c",
+      "route": "lose"
+    },
+    {
+      "file": "lose_04_punished.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 759190,
+      "sha256": "a5dac4bde11ebb51fd7db3714fd234d9fc06901caf1c9965f4ef75e18d13a996",
+      "route": "lose"
+    },
+    {
+      "file": "lose_05_retaliate.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 761669,
+      "sha256": "5dc5d47eed95f90e77e46b83071c03b375192211cf663b34f3d62e25f0563430",
+      "route": "lose"
+    },
+    {
+      "file": "lose_06_enemy_nova.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 648852,
+      "sha256": "f3f937f50642a9fe0ef90207c9c88ec53c11ab9370310e81a1a9cdbe6a40a508",
+      "route": "lose"
+    },
+    {
+      "file": "lose_07_forge.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 518702,
+      "sha256": "f2589570b47be412d9e57d91b9555dc8ca09c3f78b03d4e0c5ff997135ef7707",
+      "route": "lose"
+    },
+    {
+      "file": "lose_08_round2.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 775013,
+      "sha256": "0e1c964bfc9035024e11a50d3007c25794448b670fabd68adb4a2c81398d617d",
+      "route": "lose"
+    },
+    {
+      "file": "lose_10_defeat.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 538568,
+      "sha256": "8b70fe0203336262a4f04f5bf21066b98a209e2d27ec8543e4e22856a6bf0bfc",
+      "route": "lose"
+    }
+  ],
+  "automatic": true,
+  "human_tested": false
+}

@@ -1,0 +1,16 @@
+PROOF PASS win load four atlases tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF PASS win 01_title tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF PASS win 02_select tick=21 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF PASS win 03_approach tick=54 round=1 hp=940/1160 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=1
+PROOF PASS win 05_chain tick=88 round=1 hp=940/1030 score=0:0 flux=52 hits=2 guards=0 parries=0 best=2 casts=0 aiMask=9
+PROOF PASS win 04_deflect tick=151 round=1 hp=940/938 score=0:0 flux=96 hits=3 guards=1 parries=1 best=3 casts=0 aiMask=25
+PROOF PASS win 06_nova tick=169 round=1 hp=940/651 score=0:0 flux=31 hits=4 guards=1 parries=1 best=3 casts=1 aiMask=25
+PROOF PASS win 07_forge tick=418 round=1 hp=940/0 score=1:0 flux=31 hits=11 guards=3 parries=3 best=3 casts=3 aiMask=25
+PROOF PASS win 08_round2 tick=463 round=2 hp=940/1160 score=1:0 flux=40 hits=11 guards=3 parries=3 best=3 casts=3 aiMask=57
+PROOF PASS win 09_overdrive tick=649 round=2 hp=940/440 score=1:0 flux=36 hits=19 guards=3 parries=3 best=3 casts=5 aiMask=57
+PROOF PASS win 10_victory tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57
+PROOF PASS win input and contact tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57
+PROOF PASS win cpu stalk defend-or-punish strike tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57
+PROOF PASS win advanced mechanics tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57
+PROOF PASS win rematch tick=797 round=1 hp=940/1160 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF COMPLETE win

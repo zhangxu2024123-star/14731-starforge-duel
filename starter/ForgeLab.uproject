@@ -1,0 +1,13 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Games",
+    "Description": "Starforge Duel / starter",
+    "Modules": [
+        {
+            "Name": "ForgeLab",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ]
+}

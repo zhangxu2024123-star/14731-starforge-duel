@@ -1,0 +1,29 @@
+python tools/tune.py
+automated sweep, 2 styles x 4 policies x 16 seeds per difficulty
+interval=14 exit=0
+level=1 style=0 policy=0 score=2:0 ticks=670 hits=16 guards=5 parries=5 breaks=0 counters=7 supers=5 best=3 hp=1160 cpu=0 history=27 wins=16/16
+level=1 style=0 policy=1 score=0:2 ticks=797 hits=0 guards=0 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=27 wins=0/16
+level=1 style=0 policy=2 score=2:0 ticks=1330 hits=24 guards=0 parries=0 breaks=0 counters=23 supers=0 best=1 hp=563 cpu=0 history=27 wins=3/16
+level=1 style=0 policy=3 score=0:2 ticks=2601 hits=0 guards=42 parries=8 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=1 style=1 policy=0 score=2:0 ticks=768 hits=22 guards=5 parries=5 breaks=0 counters=10 supers=7 best=3 hp=940 cpu=0 history=25 wins=16/16
+level=1 style=1 policy=1 score=0:2 ticks=700 hits=1 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=1160 history=27 wins=0/16
+level=1 style=1 policy=2 score=1:2 ticks=1792 hits=39 guards=0 parries=0 breaks=0 counters=38 supers=0 best=1 hp=0 cpu=614 history=59 wins=0/16
+level=1 style=1 policy=3 score=0:2 ticks=1245 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16
+interval=10 exit=0
+level=1 style=0 policy=0 score=2:0 ticks=646 hits=11 guards=6 parries=6 breaks=0 counters=7 supers=4 best=3 hp=1160 cpu=0 history=31 wins=16/16
+level=1 style=0 policy=1 score=0:2 ticks=929 hits=2 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=764 history=31 wins=0/16
+level=1 style=0 policy=2 score=2:0 ticks=1827 hits=24 guards=0 parries=0 breaks=0 counters=23 supers=0 best=1 hp=5 cpu=0 history=27 wins=5/16
+level=1 style=0 policy=3 score=0:2 ticks=2313 hits=0 guards=37 parries=7 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=1 style=1 policy=0 score=2:0 ticks=768 hits=22 guards=5 parries=5 breaks=0 counters=10 supers=7 best=3 hp=940 cpu=0 history=57 wins=16/16
+level=1 style=1 policy=1 score=0:2 ticks=792 hits=3 guards=0 parries=0 breaks=0 counters=3 supers=0 best=1 hp=0 cpu=1000 history=27 wins=0/16
+level=1 style=1 policy=2 score=0:2 ticks=1143 hits=24 guards=0 parries=0 breaks=0 counters=24 supers=0 best=1 hp=0 cpu=478 history=27 wins=0/16
+level=1 style=1 policy=3 score=0:2 ticks=1241 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16
+interval=7 exit=0
+level=1 style=0 policy=0 score=2:0 ticks=713 hits=16 guards=7 parries=7 breaks=0 counters=7 supers=6 best=3 hp=1160 cpu=0 history=25 wins=16/16
+level=1 style=0 policy=1 score=0:2 ticks=845 hits=1 guards=0 parries=0 breaks=0 counters=0 supers=0 best=1 hp=0 cpu=753 history=31 wins=0/16
+level=1 style=0 policy=2 score=1:2 ticks=2332 hits=24 guards=0 parries=0 breaks=0 counters=24 supers=0 best=1 hp=0 cpu=513 history=27 wins=1/16
+level=1 style=0 policy=3 score=0:2 ticks=2547 hits=0 guards=41 parries=7 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=1 style=1 policy=0 score=2:0 ticks=772 hits=22 guards=5 parries=5 breaks=0 counters=10 supers=7 best=3 hp=940 cpu=0 history=25 wins=16/16
+level=1 style=1 policy=1 score=0:2 ticks=670 hits=2 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=1032 history=31 wins=0/16
+level=1 style=1 policy=2 score=0:2 ticks=1084 hits=15 guards=0 parries=0 breaks=0 counters=15 supers=0 best=1 hp=0 cpu=726 history=27 wins=0/16
+level=1 style=1 policy=3 score=0:2 ticks=1241 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16

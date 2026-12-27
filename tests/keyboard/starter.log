@@ -1,0 +1,10 @@
+"G:\Epic Games\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe" .\starter\ForgeLab.uproject -game -windowed -ResX=1280 -ResY=720 -ForceRes -NoSplash -NoLiveCoding -NoSound -NoSteam -dx11 -ModelContextProtocolPort=14732 -noscreenmessages -NoCrashDialog -NoPause -unattended -stdout -FullStdOutLogOutput
+F9 down
+F9 up
+starter-initial.png bb3efa8f5314c59ece108aebeb9d7d6c8148c1c14e7e3655cea92f1efe41b104
+D down
+D up
+F9 down
+F9 up
+starter-input.png cb8da1c5b52642895f09394e8cf2597b6238db37b3dc8481315b2bd202369383
+exit_code=0

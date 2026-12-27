@@ -1,0 +1,38 @@
+"G:\Epic Games\UE_5.9\Engine\Build\BatchFiles\Build.bat" ForgeLabEditor Win64 Development -Project=.\starter\ForgeLab.uproject -WaitMutex -NoHotReloadFromIDE -NoUBTMakefiles
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ForgeLabEditor Win64 Development -Project=.\starter\ForgeLab.uproject -WaitMutex -NoHotReloadFromIDE -NoUBTMakefiles
+Log file: %USERPROFILE%\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (20 physical cores, 28 logical cores)
+  Executing up to 20 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for ForgeLabEditor (no existing makefile)
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
+UHT compiled-in object format Default
+Building ForgeLabEditor...
+===== Toolchain Information =====
+Using ISPC compiler (G:\Epic Games\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35230 toolchain (E:\GPU6Tools\VS2022\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 9 action(s)
+  CPU 20 physical cores, 28 logical cores
+  Memory 31.7 GB physical, 22.69 GB/56.7 GB committed
+  UBA Storage capacity 40 GB
+[1/9] Compile Resource [x64] Default.rc2
+[2/9] Compile [x64] SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.cpp
+[3/9] Compile [x64] ForgeLab.cpp
+[4/9] Compile [x64] PerModuleInline.gen.cpp
+[5/9] Compile [x64] Module.ForgeLab.gen.cpp
+[6/9] Compile [x64] ForgeLabMode.cpp
+[7/9] Link [x64] UnrealEditor-ForgeLab.lib
+  ￕ�ￔￚﾴﾴﾽﾨ﾿￢ ./starter/Intermediate/Build/Win64/x64/UnrealEditor/Development/ForgeLab/UnrealEditor-ForgeLab.lib ﾺￍﾶￔￏ￳ ./starter/Intermediate/Build/Win64/x64/UnrealEditor/Development/ForgeLab/UnrealEditor-ForgeLab.exp
+[8/9] Link [x64] UnrealEditor-ForgeLab.dll
+[9/9] WriteMetadata ForgeLabEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 26.71 seconds
+Output binary: G:\Epic Games\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Trace written to file %USERPROFILE%\AppData\Local\UnrealBuildTool\Trace.uba with size 12.5kb
+
+exit_code=0

@@ -1,0 +1,189 @@
+python tests/logic.py
+PASS 01 boot title
+PASS 02 select and switch difficulty
+PASS 03 style stats
+PASS 04 standard interval
+PASS 05 inferno interval
+PASS 06 final rage interval
+PASS 07 pause protects timer and attacks
+PASS 08 training dummy toggle
+PASS 09 practice KO resets
+PASS 10 jab cannot hit at age six
+PASS 11 age seven deals 67 and 18 stun
+PASS 12 invulnerability and recoil
+PASS 13 jab freeze and flux
+PASS 14 queue survives hit stop
+PASS 15 push and no repeat, cancel not open
+PASS 16 cancel opens at startup plus two
+PASS 17 second hit floor(102 * 87 / 100)
+PASS 18 one beyond reach
+PASS 19 inclusive reach
+PASS 20 lance jab
+PASS 21 lance drive
+PASS 22 lance crush
+PASS 23 maul crush
+PASS 24 late guard chips four
+PASS 25 splinter bonus 57 + 12
+PASS 26 free regen before guard at tick 3600
+PASS 27 posture equality shatters
+PASS 28 post break armor recovery
+PASS 29 last parry age four
+PASS 30 age five is ordinary block
+PASS 31 interrupt floor(67 * 125 / 100)
+PASS 32 step through attack
+PASS 33 no second step during cooldown
+PASS 34 step reopens on tick 48
+PASS 35 nova denied one short
+PASS 36 nova priority and exact cost
+PASS 37 maul nova
+PASS 38 capacitor lance nova
+PASS 39 buffer expires before eighth sample
+PASS 40 buffer valid seventh sample
+PASS 41 corner pushbox clamp
+PASS 42 rage below 38 percent
+PASS 43 rage above threshold
+PASS 44 guard cannot chip KO
+PASS 45 exact lethal round one
+PASS 46 forge carries score resets HP
+PASS 47 timeout compares fractions not raw hp
+PASS 48 third-round armor tiebreak
+PASS 49 perfect tie belongs to defender CPU
+PASS 50 AI punishes recovery
+auto=lose ticks=957 score=0:2 hp=0:764 hits=2 guards=0 parries=0 supers=0 best=1 history=31
+PASS 51 reckless policy loses by KO
+PASS 52 multiple AI decisions
+PASS 53 fresh rematch
+auto=win ticks=796 score=2:0 hp=940:0 hits=22 guards=5 parries=5 supers=7 best=3 history=57
+PASS 54 pilot wins by KO
+PASS 55 multiple AI decisions
+PASS 56 parry cancel special in real match
+PASS 57 fresh rematch
+{"passed":57,"total":57}
+exit_code=0
+python tests/routes.py
+observer.cpp
+win ok 0 01_title
+win ok 21 02_select
+win ok 54 03_approach
+win ok 88 05_chain
+win ok 151 04_deflect
+win ok 169 06_nova
+win ok 418 07_forge
+win ok 463 08_round2
+win ok 649 09_overdrive
+win ok 796 10_victory
+win ok 796 input and contact
+win ok 796 cpu stalk defend-or-punish strike
+win ok 796 advanced mechanics
+win ok 797 rematch
+route=win events=10 failures=0 stopped=1
+lose ok 0 01_title
+lose ok 21 02_select
+lose ok 54 03_approach
+lose ok 116 05_retaliate
+lose ok 158 04_punished
+lose ok 232 06_enemy_nova
+lose ok 512 07_forge
+lose ok 557 08_round2
+lose ok 957 10_defeat
+lose ok 957 input and contact
+lose ok 957 cpu stalk defend-or-punish strike
+lose ok 958 rematch
+route=lose events=9 failures=0 stopped=1
+exit_code=0
+python tests/logic.py --balance
+level=0 style=0 policy=0 score=2:0 ticks=587 hits=16 guards=4 parries=4 breaks=0 counters=6 supers=5 best=3 hp=1160 cpu=0 history=57 wins=16/16
+level=0 style=0 policy=1 score=0:2 ticks=758 hits=0 guards=0 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=929 history=31 wins=0/16
+level=0 style=0 policy=2 score=2:0 ticks=1185 hits=24 guards=0 parries=0 breaks=0 counters=23 supers=0 best=1 hp=912 cpu=0 history=59 wins=5/16
+level=0 style=0 policy=3 score=0:2 ticks=2286 hits=0 guards=36 parries=6 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=0 style=1 policy=0 score=2:0 ticks=737 hits=19 guards=6 parries=6 breaks=0 counters=10 supers=6 best=3 hp=940 cpu=0 history=25 wins=16/16
+level=0 style=1 policy=1 score=0:2 ticks=700 hits=2 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=1032 history=27 wins=0/16
+level=0 style=1 policy=2 score=0:2 ticks=1013 hits=18 guards=0 parries=0 breaks=0 counters=17 supers=0 best=1 hp=0 cpu=800 history=27 wins=1/16
+level=0 style=1 policy=3 score=0:2 ticks=1250 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16
+level=1 style=0 policy=0 score=2:0 ticks=646 hits=11 guards=6 parries=6 breaks=0 counters=7 supers=4 best=3 hp=1160 cpu=0 history=31 wins=16/16
+level=1 style=0 policy=1 score=0:2 ticks=929 hits=2 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=764 history=31 wins=0/16
+level=1 style=0 policy=2 score=2:0 ticks=1827 hits=24 guards=0 parries=0 breaks=0 counters=23 supers=0 best=1 hp=5 cpu=0 history=27 wins=5/16
+level=1 style=0 policy=3 score=0:2 ticks=2313 hits=0 guards=37 parries=7 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=1 style=1 policy=0 score=2:0 ticks=768 hits=22 guards=5 parries=5 breaks=0 counters=10 supers=7 best=3 hp=940 cpu=0 history=57 wins=16/16
+level=1 style=1 policy=1 score=0:2 ticks=792 hits=3 guards=0 parries=0 breaks=0 counters=3 supers=0 best=1 hp=0 cpu=1000 history=27 wins=0/16
+level=1 style=1 policy=2 score=0:2 ticks=1143 hits=24 guards=0 parries=0 breaks=0 counters=24 supers=0 best=1 hp=0 cpu=478 history=27 wins=0/16
+level=1 style=1 policy=3 score=0:2 ticks=1241 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16
+exit_code=0
+python tools/tune.py
+python tools/tune.py
+automated sweep, 2 styles x 4 policies x 16 seeds per difficulty
+interval=14 exit=0
+level=1 style=0 policy=0 score=2:0 ticks=670 hits=16 guards=5 parries=5 breaks=0 counters=7 supers=5 best=3 hp=1160 cpu=0 history=27 wins=16/16
+level=1 style=0 policy=1 score=0:2 ticks=797 hits=0 guards=0 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=27 wins=0/16
+level=1 style=0 policy=2 score=2:0 ticks=1330 hits=24 guards=0 parries=0 breaks=0 counters=23 supers=0 best=1 hp=563 cpu=0 history=27 wins=3/16
+level=1 style=0 policy=3 score=0:2 ticks=2601 hits=0 guards=42 parries=8 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=1 style=1 policy=0 score=2:0 ticks=768 hits=22 guards=5 parries=5 breaks=0 counters=10 supers=7 best=3 hp=940 cpu=0 history=25 wins=16/16
+level=1 style=1 policy=1 score=0:2 ticks=700 hits=1 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=1160 history=27 wins=0/16
+level=1 style=1 policy=2 score=1:2 ticks=1792 hits=39 guards=0 parries=0 breaks=0 counters=38 supers=0 best=1 hp=0 cpu=614 history=59 wins=0/16
+level=1 style=1 policy=3 score=0:2 ticks=1245 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16
+interval=10 exit=0
+level=1 style=0 policy=0 score=2:0 ticks=646 hits=11 guards=6 parries=6 breaks=0 counters=7 supers=4 best=3 hp=1160 cpu=0 history=31 wins=16/16
+level=1 style=0 policy=1 score=0:2 ticks=929 hits=2 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=764 history=31 wins=0/16
+level=1 style=0 policy=2 score=2:0 ticks=1827 hits=24 guards=0 parries=0 breaks=0 counters=23 supers=0 best=1 hp=5 cpu=0 history=27 wins=5/16
+level=1 style=0 policy=3 score=0:2 ticks=2313 hits=0 guards=37 parries=7 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=1 style=1 policy=0 score=2:0 ticks=768 hits=22 guards=5 parries=5 breaks=0 counters=10 supers=7 best=3 hp=940 cpu=0 history=57 wins=16/16
+level=1 style=1 policy=1 score=0:2 ticks=792 hits=3 guards=0 parries=0 breaks=0 counters=3 supers=0 best=1 hp=0 cpu=1000 history=27 wins=0/16
+level=1 style=1 policy=2 score=0:2 ticks=1143 hits=24 guards=0 parries=0 breaks=0 counters=24 supers=0 best=1 hp=0 cpu=478 history=27 wins=0/16
+level=1 style=1 policy=3 score=0:2 ticks=1241 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16
+interval=7 exit=0
+level=1 style=0 policy=0 score=2:0 ticks=713 hits=16 guards=7 parries=7 breaks=0 counters=7 supers=6 best=3 hp=1160 cpu=0 history=25 wins=16/16
+level=1 style=0 policy=1 score=0:2 ticks=845 hits=1 guards=0 parries=0 breaks=0 counters=0 supers=0 best=1 hp=0 cpu=753 history=31 wins=0/16
+level=1 style=0 policy=2 score=1:2 ticks=2332 hits=24 guards=0 parries=0 breaks=0 counters=24 supers=0 best=1 hp=0 cpu=513 history=27 wins=1/16
+level=1 style=0 policy=3 score=0:2 ticks=2547 hits=0 guards=41 parries=7 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=1 style=1 policy=0 score=2:0 ticks=772 hits=22 guards=5 parries=5 breaks=0 counters=10 supers=7 best=3 hp=940 cpu=0 history=25 wins=16/16
+level=1 style=1 policy=1 score=0:2 ticks=670 hits=2 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=1032 history=31 wins=0/16
+level=1 style=1 policy=2 score=0:2 ticks=1084 hits=15 guards=0 parries=0 breaks=0 counters=15 supers=0 best=1 hp=0 cpu=726 history=27 wins=0/16
+level=1 style=1 policy=3 score=0:2 ticks=1241 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16
+exit_code=0
+python tests/ueverify.py reference
+RUN "G:\Epic Games\UE_5.9\Engine\Build\BatchFiles\Build.bat" StarforgeEditor Win64 Development -Project=.\reference\Starforge.uproject -WaitMutex -NoHotReloadFromIDE -NoUBTMakefiles
+build-reference exit 0 time 95.62
+built UnrealEditor-Starforge.dll ea1420a6b4e4f5ca2658b0777a5292e2b2b451213a90151894d7c85b1f65e1c5
+exit_code=0
+python tests/ueverify.py starter
+RUN "G:\Epic Games\UE_5.9\Engine\Build\BatchFiles\Build.bat" ForgeLabEditor Win64 Development -Project=.\starter\ForgeLab.uproject -WaitMutex -NoHotReloadFromIDE -NoUBTMakefiles
+build-starter exit 0 time 31.62
+built UnrealEditor-ForgeLab.dll 91fcf61329d6df058a1cc025a421ee9b8ca05332fef3dfc8d362b9da33b2c116
+exit_code=0
+python tests/ueverify.py smoke
+RUN "G:\Epic Games\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe" .\reference\Starforge.uproject -game -windowed -ResX=1280 -ResY=720 -ForceRes -NoSplash -NoLiveCoding -NoSound -NoSteam -dx11 -ModelContextProtocolPort=14731 -AutoRoute=win -unattended -NoPause -noscreenmessages -stdout -FullStdOutLogOutput -NoCrashDialog
+win exit 0 time 49.42
+PROOF PASS win load four atlases tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF PASS win 01_title tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF PASS win 02_select tick=21 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF PASS win 03_approach tick=54 round=1 hp=940/1160 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=1
+PROOF PASS win 05_chain tick=88 round=1 hp=940/1030 score=0:0 flux=52 hits=2 guards=0 parries=0 best=2 casts=0 aiMask=9
+PROOF PASS win 04_deflect tick=151 round=1 hp=940/938 score=0:0 flux=96 hits=3 guards=1 parries=1 best=3 casts=0 aiMask=25
+PROOF PASS win 06_nova tick=169 round=1 hp=940/651 score=0:0 flux=31 hits=4 guards=1 parries=1 best=3 casts=1 aiMask=25
+PROOF PASS win 07_forge tick=418 round=1 hp=940/0 score=1:0 flux=31 hits=11 guards=3 parries=3 best=3 casts=3 aiMask=25
+PROOF PASS win 08_round2 tick=463 round=2 hp=940/1160 score=1:0 flux=40 hits=11 guards=3 parries=3 best=3 casts=3 aiMask=57
+PROOF PASS win 09_overdrive tick=649 round=2 hp=940/440 score=1:0 flux=36 hits=19 guards=3 parries=3 best=3 casts=5 aiMask=57
+PROOF PASS win 10_victory tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57
+PROOF PASS win input and contact tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57
+PROOF PASS win cpu stalk defend-or-punish strike tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57
+PROOF PASS win advanced mechanics tick=796 round=2 hp=940/0 score=2:0 flux=2 hits=22 guards=5 parries=5 best=3 casts=7 aiMask=57
+PROOF PASS win rematch tick=797 round=1 hp=940/1160 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF COMPLETE win
+RUN "G:\Epic Games\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe" .\reference\Starforge.uproject -game -windowed -ResX=1280 -ResY=720 -ForceRes -NoSplash -NoLiveCoding -NoSound -NoSteam -dx11 -ModelContextProtocolPort=14731 -AutoRoute=lose -unattended -NoPause -noscreenmessages -stdout -FullStdOutLogOutput -NoCrashDialog
+lose exit 0 time 50.94
+PROOF PASS lose load four atlases tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF PASS lose 01_title tick=0 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF PASS lose 02_select tick=21 round=1 hp=0/0 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF PASS lose 03_approach tick=54 round=1 hp=1160/940 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=1
+PROOF PASS lose 05_retaliate tick=116 round=1 hp=1160/720 score=0:0 flux=42 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=11
+PROOF PASS lose 04_punished tick=158 round=1 hp=1110/720 score=0:0 flux=52 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=27
+PROOF PASS lose 06_enemy_nova tick=232 round=1 hp=723/720 score=0:0 flux=82 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=27
+PROOF PASS lose 07_forge tick=512 round=1 hp=0/720 score=0:1 flux=100 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=27
+PROOF PASS lose 08_round2 tick=557 round=2 hp=1160/940 score=0:1 flux=40 hits=1 guards=0 parries=0 best=1 casts=0 aiMask=27
+PROOF PASS lose 10_defeat tick=957 round=2 hp=0/764 score=0:2 flux=100 hits=2 guards=0 parries=0 best=1 casts=0 aiMask=31
+PROOF PASS lose input and contact tick=957 round=2 hp=0/764 score=0:2 flux=100 hits=2 guards=0 parries=0 best=1 casts=0 aiMask=31
+PROOF PASS lose cpu stalk defend-or-punish strike tick=957 round=2 hp=0/764 score=0:2 flux=100 hits=2 guards=0 parries=0 best=1 casts=0 aiMask=31
+PROOF PASS lose rematch tick=958 round=1 hp=1160/940 score=0:0 flux=20 hits=0 guards=0 parries=0 best=0 casts=0 aiMask=0
+PROOF COMPLETE lose
+{"passed": 28, "total": 28, "images": 18}
+exit_code=0

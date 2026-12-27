@@ -1,0 +1,22 @@
+python tests/logic.py --balance
+cl.exe /nologo /std:c++20 /EHsc /permissive- /utf-8 /W4 /WX /O2 /I".\reference\Source\Starforge" ".\tools\sim.cpp" /Fe:duel.exe
+sim.cpp
+build_exit=0
+duel.exe
+level=0 style=0 policy=0 score=2:0 ticks=587 hits=16 guards=4 parries=4 breaks=0 counters=6 supers=5 best=3 hp=1160 cpu=0 history=57 wins=16/16
+level=0 style=0 policy=1 score=0:2 ticks=758 hits=0 guards=0 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=929 history=31 wins=0/16
+level=0 style=0 policy=2 score=2:0 ticks=1185 hits=24 guards=0 parries=0 breaks=0 counters=23 supers=0 best=1 hp=912 cpu=0 history=59 wins=5/16
+level=0 style=0 policy=3 score=0:2 ticks=2286 hits=0 guards=36 parries=6 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=0 style=1 policy=0 score=2:0 ticks=737 hits=19 guards=6 parries=6 breaks=0 counters=10 supers=6 best=3 hp=940 cpu=0 history=25 wins=16/16
+level=0 style=1 policy=1 score=0:2 ticks=700 hits=2 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=1032 history=27 wins=0/16
+level=0 style=1 policy=2 score=0:2 ticks=1013 hits=18 guards=0 parries=0 breaks=0 counters=17 supers=0 best=1 hp=0 cpu=800 history=27 wins=1/16
+level=0 style=1 policy=3 score=0:2 ticks=1250 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16
+level=1 style=0 policy=0 score=2:0 ticks=646 hits=11 guards=6 parries=6 breaks=0 counters=7 supers=4 best=3 hp=1160 cpu=0 history=31 wins=16/16
+level=1 style=0 policy=1 score=0:2 ticks=929 hits=2 guards=0 parries=0 breaks=0 counters=1 supers=0 best=1 hp=0 cpu=764 history=31 wins=0/16
+level=1 style=0 policy=2 score=2:0 ticks=1827 hits=24 guards=0 parries=0 breaks=0 counters=23 supers=0 best=1 hp=5 cpu=0 history=27 wins=5/16
+level=1 style=0 policy=3 score=0:2 ticks=2313 hits=0 guards=37 parries=7 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=940 history=25 wins=0/16
+level=1 style=1 policy=0 score=2:0 ticks=768 hits=22 guards=5 parries=5 breaks=0 counters=10 supers=7 best=3 hp=940 cpu=0 history=57 wins=16/16
+level=1 style=1 policy=1 score=0:2 ticks=792 hits=3 guards=0 parries=0 breaks=0 counters=3 supers=0 best=1 hp=0 cpu=1000 history=27 wins=0/16
+level=1 style=1 policy=2 score=0:2 ticks=1143 hits=24 guards=0 parries=0 breaks=0 counters=24 supers=0 best=1 hp=0 cpu=478 history=27 wins=0/16
+level=1 style=1 policy=3 score=0:2 ticks=1241 hits=0 guards=15 parries=0 breaks=0 counters=0 supers=0 best=0 hp=0 cpu=1160 history=25 wins=0/16
+run_exit=0
